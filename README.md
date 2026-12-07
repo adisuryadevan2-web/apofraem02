@@ -1,1 +1,3 @@
-Saya sedang menyiapkan perubahan tema Natal 3D.
+# Nihongo Galaxy
+
+Website pembelajaran bahasa Jepang dengan tema Natal 3D.
